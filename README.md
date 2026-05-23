@@ -1,9 +1,9 @@
-# Martín Matías - Portfolio 2026
+# Medjoubi Mohamed Ramy - Portfolio 2026
 
 ![Portfolio Banner](https://via.placeholder.com/1200x400.png?text=Mart%C3%ADn+Mat%C3%ADas+Portfolio)
 
-> **Frontend Developer & SEO Specialist**
-> Merging technical development with SEO strategies and UX design to build high-impact digital experiences.
+> **Full stack developer & DevOps engineer**
+> Merging technical development with DevOps engineering to build high-impact digital experiences.
 
 ## 🚀 Overview
 

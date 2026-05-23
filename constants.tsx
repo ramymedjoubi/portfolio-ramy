@@ -1,149 +1,178 @@
 import { ContentData, Language } from './types';
 
 export const CONTENT: Record<Language, ContentData> = {
-  es: {
+    fr: {
     nav: {
-      about: "Sobre Mí",
-      projects: "Proyectos",
-      skills: "Habilidades",
-      contact: "Contacto",
+      about: "À propos",
+      projects: "Projets",
+      skills: "Compétences",
+      contact: "Contact",
     },
     hero: {
-      greeting: "Hola, soy Martín Matías",
-      role: "Frontend Developer & SEO Specialist",
-      description: "Fusiono el desarrollo técnico con estrategias de SEO y diseño UX para crear experiencias digitales de alto impacto. Especialista en React, optimización de motores de búsqueda y diseño centrado en el usuario.",
-      ctaPrimary: "Contáctame",
-      ctaSecondary: "Descargar CV",
+      greeting: "Salut, je suis Medjoubi Mohamed Ramy",
+      role: "Développeur full stack & ingénieur DevOps",
+      description:
+        "Je combine le développement full stack et l’ingénierie DevOps pour créer des solutions digitales évolutives, sécurisées et performantes. Spécialiste des technologies web modernes, de l’automatisation et des workflows CI/CD.",
+      ctaPrimary: "Me contacter",
+      ctaSecondary: "Télécharger CV",
     },
     about: {
-      title: "Sobre Mí",
-      text: "Apasionado por la tecnología y el marketing digital. Con experiencia diversa desde el desarrollo web, optimización de motores de búsqueda y diseño UX/UI, me enfoco en crear soluciones que no solo se vean bien, sino que funcionen y conviertan.",
+      title: "À propos de moi",
+      text:
+        "Passionné par la technologie et l’innovation digitale. Avec une expertise couvrant le développement full stack et l’ingénierie DevOps, je me concentre sur la création de solutions évolutives, efficaces et performantes qui ont un réel impact.",
     },
     skills: {
-      title: "Arsenal Tecnológico",
+      title: "Compétences techniques",
       categories: {
-        technical: "Desarrollo Web",
-        design: "Diseño UX/UI",
-        marketing: "Marketing & SEO",
-        languages: "Idiomas",
+        technical: "Développement Web",
+        design: "Développement Mobile",
+        marketing: "DevOps",
+        languages: "Langues",
       },
     },
     projects: {
-      title: "Proyectos Freelance",
+      title: "Quelques-uns de mes projets",
       items: [
         {
-          title: "Plataforma de Alquileres Universitarios",
-          role: "Full Stack Developer",
-          description: "Desarrollo y adaptación de una plataforma web para conectar estudiantes con alojamientos. Implementación de autenticación segura y búsqueda geolocalizada.",
-          tech: ["React", "Firebase", "Google Maps API", "CSS Modules"],
+          title: "Site web Cristor",
+          role: "Développeur Full Stack",
+          description:
+            "Le projet consiste à concevoir et développer une application web moderne et responsive qui présente les produits, l’identité de marque et les services de l’entreprise de manière structurée et intuitive.",
+          tech: ["Next.js", "Strapi", "Tailwind CSS", "AI Integration"],
+          link: "https://cristor.dz", 
+          image: "img/cristor.png",
         },
         {
-          title: "Estrategia SEO Sector Salud",
-          role: "SEO Specialist",
-          description: "Diseño e implementación de estrategias de posicionamiento orgánico y campañas SEM para clínicas y profesionales de la salud, logrando un aumento significativo en leads cualificados.",
-          tech: ["SEO Técnico", "Google Ads", "Analytics", "Auditoría Web"],
+          title: "Proxima services Installer",
+          role: "Développeur mobile",
+          description:
+            "L’application permet d’accéder en temps réel aux tâches assignées, de consulter les détails des commandes, de mettre à jour le statut des interventions et de confirmer la réalisation des installations ou réparations. Elle assure également le suivi des flux de travail entre les techniciens et le système central.",
+          tech: ["Flutter", "Dart", "Firebase", "Rest API"],
+          link: "https://play.google.com/store/apps/details?id=com.condor.proxima_services&pcampaignid=web_share", 
+          image: "img/proxima.png",
         },
         {
-          title: "Sistema de Gestión Documental",
-          role: "Frontend Developer",
-          description: "Desarrollo de interfaz para sistema de gestión de documentos estatales, integrando servicios de inteligencia artificial para clasificación automática.",
-          tech: ["React", "Python", "AI Integration", "Agile"],
+          title: "E-Faciliti",
+          role: "Développeur Full Stack",
+          description:
+            "Participation aux mises à jour continues, améliorations et évolutions des fonctionnalités sur les systèmes frontend et backend pour des plateformes bancaires et back-office. Responsabilité de l’intégration des changements API et UI, maintien de la stabilité et amélioration des performances globales.",
+          tech: ["React", "Python", "MySQL", "Agile", "Rest API", "Tailwind CSS"],
+          link: "https://e-faciliti.dz", 
+          image: "img/efaciliti.png",
         },
         {
-          title: "Dashboard de Análisis SEO",
-          role: "Data Analyst",
-          description: "Creación de herramientas internas para el análisis de tráfico orgánico y optimización de estructura web, mejorando la visibilidad de múltiples sitios clientes.",
-          tech: ["Python", "Data Analysis", "SEO Tools", "Reporting"],
-        }
-      ]
+          title: "Condor Immo",
+          role: "Développeur Full Stack",
+          description:
+            "Développement d’une plateforme interne utilisée par Condor pour gérer les projets immobiliers, incluant la création d’articles. Le système prend en charge tout le cycle de vie des projets, de la création à la gestion des unités, jusqu’au suivi des ventes et des clients.",
+          tech: ["Dolibarr ERP", "PHP", "MySQL", "Reporting"],
+          image: "img/condor-immo.jpeg",
+        },
+      ],
     },
     education: {
-      title: "Educación y Certificaciones",
+      title: "Éducation & Certifications",
       items: [
         {
-          institution: "Google - Coursera",
-          degree: "UX/UI & Product Design",
-          period: "Certificación",
-          location: "Online",
-          skills: ["Wireframing", "Prototyping", "Figma", "User Research"]
+          institution: "Master en informatique",
+          degree: "Réseaux et Multimédia",
+          period: "2020 - 2025",
+          location:
+            "Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arreridj, Algérie",
+          skills: [
+            "Réseaux informatiques",
+            "Bases du développement",
+            "Systèmes multimédias",
+            "Administration système",
+          ],
         },
         {
-          institution: "ONE Oracle Next Education",
-          degree: "Desarrollo Web Frontend",
-          period: "Certificación",
-          location: "Online",
-          skills: ["HTML5", "CSS3", "JavaScript", "React"]
+          institution: "Licence en anglais technique",
+          degree: "Anglais technique",
+          period: "2023 - 2026",
+          location:
+            "Université de l’éducation continue, Bordj Bou Arreridj, Algérie",
+          skills: [
+            "Rédaction technique",
+            "Communication technique",
+            "Vocabulaire technique",
+            "Grammaire et structure",
+          ],
         },
-        {
-          institution: "Google Learn",
-          degree: "Fundamentos de Marketing Digital",
-          period: "Certificación",
-          location: "Online",
-          skills: ["SEO", "SEM", "Analytics", "E-commerce"]
-        },
-        {
-          institution: "DeepLearning.ai",
-          degree: "Prompt Engineering for Developers",
-          period: "Certificación",
-          location: "Online"
-        }
-      ]
+        // {
+        //   institution: "Google Learn",
+        //   degree: "Fondamentaux du marketing digital",
+        //   period: "Certification",
+        //   location: "En ligne",
+        //   skills: ["SEO", "SEM", "Analytics", "E-commerce"],
+        // },
+        // {
+        //   institution: "DeepLearning.ai",
+        //   degree: "Prompt Engineering for Developers",
+        //   period: "Certification",
+        //   location: "En ligne",
+        // },
+      ],
     },
-
     reviews: {
-      title: "Lo que dicen mis clientes",
+      title: "Ce que disent mes clients",
       items: [
         {
           id: 1,
           name: "Carlos Rodríguez",
-          role: "CEO",
+          role: "PDG",
           company: "TechSolutions",
-          text: "Martín transformó completamente nuestra presencia online. Su enfoque en SEO técnico y UX resultó en un aumento del 40% en nuestras conversiones.",
-          services: ["SEO", "Desarrollo Web", "UX"]
+          text:
+            "Martín a complètement transformé notre présence en ligne. Son approche du SEO technique et de l’UX a augmenté nos conversions de 40%.",
+          services: ["SEO", "Développement Web", "UX"],
         },
         {
           id: 2,
           name: "Ana García",
-          role: "Marketing Manager",
+          role: "Responsable marketing",
           company: "EcoStore",
-          text: "Excelente profesional. Entendió perfectamente nuestra visión y la potenció con una estrategia de marketing digital impecable.",
-          services: ["Marketing", "SEM"]
+          text:
+            "Excellent professionnel. Il a parfaitement compris notre vision et l’a améliorée avec une stratégie de marketing digital impeccable.",
+          services: ["Marketing", "SEM"],
         },
         {
           id: 3,
           name: "Javier López",
-          role: "Fundador",
+          role: "Fondateur",
           company: "StartUp Lab",
-          text: "La capacidad de Martín para fusionar diseño y código es impresionante. La nueva landing page es rápida, hermosa y eficiente.",
-          services: ["Desarrollo Web", "Diseño UI"]
+          text:
+            "La capacité de Martín à combiner design et code est impressionnante. La nouvelle landing page est rapide, belle et efficace.",
+          services: ["Développement Web", "UI Design"],
         },
         {
           id: 4,
           name: "Sofía Martínez",
-          role: "Directora Operativa",
+          role: "Directeur des opérations",
           company: "Global Services",
-          text: "Un socio estratégico clave. Nos ayudó a optimizar nuestros procesos internos con un dashboard a medida.",
-          services: ["Desarrollo Web", "Data Analysis"]
-        }
-      ]
+          text:
+            "Un partenaire stratégique clé. Il nous a aidés à optimiser nos processus internes avec un dashboard sur mesure.",
+          services: ["Développement Web", "Data Analysis"],
+        },
+      ],
     },
     contact: {
-      title: "Hablemos",
-      subtitle: "¿Tienes un proyecto en mente? Transformemos tus ideas en realidad digital.",
-      namePlaceholder: "Tu Nombre",
-      emailPlaceholder: "tu@email.com",
-      messagePlaceholder: "Cuéntame sobre tu proyecto...",
-      submit: "Enviar Mensaje",
-      sending: "Enviando...",
-      success: "¡Mensaje enviado con éxito!",
+      title: "Parlons-en",
+      subtitle:
+        "Vous avez un projet en tête ? Transformons vos idées en réalité digitale.",
+      namePlaceholder: "Votre nom",
+      emailPlaceholder: "votre@email.com",
+      messagePlaceholder: "Parlez-moi de votre projet...",
+      submit: "Envoyer le message",
+      sending: "Envoi...",
+      success: "Message envoyé avec succès !",
       errors: {
-        nameRequired: "El nombre es obligatorio",
-        nameShort: "El nombre debe tener al menos 2 caracteres",
-        emailRequired: "El correo es obligatorio",
-        emailInvalid: "Ingresa una dirección de correo válida",
-        messageRequired: "El mensaje es obligatorio",
-        messageShort: "El mensaje debe tener al menos 10 caracteres",
-      }
+        nameRequired: "Le nom est obligatoire",
+        nameShort: "Le nom doit contenir au moins 2 caractères",
+        emailRequired: "L’email est obligatoire",
+        emailInvalid: "Veuillez entrer une adresse email valide",
+        messageRequired: "Le message est obligatoire",
+        messageShort: "Le message doit contenir au moins 10 caractères",
+      },
     },
   },
   en: {
@@ -154,51 +183,58 @@ export const CONTENT: Record<Language, ContentData> = {
       contact: "Contact",
     },
     hero: {
-      greeting: "Hi, I'm Martín Matías",
-      role: "Frontend Developer & SEO Specialist",
-      description: "Merging technical development with SEO strategies and UX design to build high-impact digital experiences. Specialist in React, Search Engine Optimization, and user-centered design.",
+      greeting: "Hi, I'm Medjoubi Mohamed Ramy",
+      role: "Full stack developer & DevOps engineer",
+      description: "Merging full-stack development with DevOps engineering to build scalable, secure, and high-performance digital solutions. Specialist in modern web technologies, automation, and CI/CD workflows.",
       ctaPrimary: "Contact Me",
       ctaSecondary: "Download CV",
     },
     about: {
       title: "About Me",
-      text: "Passionate about technology and digital marketing. With diverse experience ranging from web development to data analysis and SEO, I focus on creating solutions that not only look good but perform and convert.",
+      text: "Passionate about technology and digital innovation. With expertise spanning full-stack development and DevOps engineering, I focus on building scalable, efficient, and high-performing digital solutions that deliver real impact.",
     },
     skills: {
-      title: "Tech Arsenal",
+      title: "Tech Skills",
       categories: {
         technical: "Web Development",
-        design: "UX/UI Design",
-        marketing: "Marketing & SEO",
+        design: "Mobile Development",
+        marketing: "DevOps",
         languages: "Languages",
       },
     },
     projects: {
-      title: "Freelance Projects",
+      title: "Some of my projects",
       items: [
         {
-          title: "University Rental Platform",
+          title: "Cristor website",
           role: "Full Stack Developer",
-          description: "Development and adaptation of a web platform connecting students with accommodation. Implemented secure authentication and geolocation search.",
-          tech: ["React", "Firebase", "Google Maps API", "CSS Modules"],
+          description: "The project consists of designing and implementing a modern, responsive web application that presents the company’s products, brand identity, and services in a structured and user-friendly way.",
+          tech: ["Next.js", "Strapi", "Tailwind CSS", "AI Integration"],
+          link: "https://cristor.dz", 
+          image: "img/cristor.png",
         },
         {
-          title: "Healthcare SEO Strategy",
-          role: "SEO Specialist",
-          description: "Design and implementation of organic positioning strategies and SEM campaigns for clinics and health professionals, achieving a significant increase in qualified leads.",
-          tech: ["Technical SEO", "Google Ads", "Analytics", "Web Audit"],
+          title: "Proxima services Installer",
+          role: "Mobile Developer",
+          description: "The application provides real-time access to assigned tasks, allowing users to view order details, update job status, add service reports, and confirm completion of installations or repairs. It also ensures clear workflow tracking between field technicians and the central system.",
+          tech: ["Flutter", "Dart", "Firebase", "Rest API"],
+          link: "https://play.google.com/store/apps/details?id=com.condor.proxima_services&pcampaignid=web_share", 
+          image: "img/proxima.png",
         },
         {
-          title: "Document Management System",
-          role: "Frontend Developer",
-          description: "Interface development for state document management system, integrating artificial intelligence services for automatic classification.",
-          tech: ["React", "Python", "AI Integration", "Agile"],
+          title: "E-Faciliti",
+          role: "Full Stack Developer",
+          description: "Worked on continuous updates, improvements, and feature enhancements across both frontend and backend systems for banking and back-office platforms. Responsible for implementing requested changes in APIs and user interfaces, maintaining system stability, and improving overall performance. Also contributed to the development of dashboards and the addition of new features to support operational and administrative workflows.",
+          tech: ["React", "Python", "MySQL", "Agile", "Rest API", "Tailwind CSS"],
+          link: "https://e-faciliti.dz", 
+          image: "img/efaciliti.png",
         },
         {
-          title: "SEO Analysis Dashboard",
-          role: "Data Analyst",
-          description: "Creation of internal tools for organic traffic analysis and web structure optimization, improving visibility for multiple client sites.",
-          tech: ["Python", "Data Analysis", "SEO Tools", "Reporting"],
+          title: "Condor Immo",
+          role: "Full Stack Developer",
+          description: "Developed an internal company platform used within Condor to manage real estate projects, including the creation of articles. The system supports the full lifecycle of projects, from creation and organization of units to sales management and client tracking. It also centralizes operational data to help teams efficiently manage construction projects and client relationships.",
+          tech: ["Dolibarr ERP", "PHP", "MySQL", "Reporting"],
+          image: "img/condor-immo.jpeg",
         }
       ]
     },
@@ -206,32 +242,32 @@ export const CONTENT: Record<Language, ContentData> = {
       title: "Education & Certificaciones",
       items: [
         {
-          institution: "Google - Coursera",
-          degree: "UX/UI & Product Design",
-          period: "Certification",
-          location: "Online",
-          skills: ["Wireframing", "Prototyping", "Figma", "User Research"]
+          institution: "Master in Computer sciences",
+          degree: "Networks and Multimedia",
+          period: "2020 - 2025",
+          location: "University Mohamed El Bachir El Ibrahimi, Bordj Bou Arreridj, Algeria",
+          skills: ["Computer networks", "Development basics", "Multimedia systems", "System administration"]
         },
         {
-          institution: "ONE Oracle Next Education",
-          degree: "Frontend Web Development",
-          period: "Certification",
-          location: "Online",
-          skills: ["HTML5", "CSS3", "JavaScript", "React"]
+          institution: "Bachelor’s degree in Technical English",
+          degree: "Technical English",
+          period: "2023 - 2026",
+          location: "University of continues education, Bordj Bou Arreridj, Algeria",
+          skills: ["Technical writing", "Technical communication", "Technical vocabulary", "Grammar and structure"]
         },
-        {
-          institution: "Google Learn",
-          degree: "Digital Marketing Fundamentals",
-          period: "Certification",
-          location: "Online",
-          skills: ["SEO", "SEM", "Analytics", "E-commerce"]
-        },
-        {
-          institution: "DeepLearning.ai",
-          degree: "Prompt Engineering for Developers",
-          period: "Certification",
-          location: "Online"
-        }
+        // {
+        //   institution: "Google Learn",
+        //   degree: "Digital Marketing Fundamentals",
+        //   period: "Certification",
+        //   location: "Online",
+        //   skills: ["SEO", "SEM", "Analytics", "E-commerce"]
+        // },
+        // {
+        //   institution: "DeepLearning.ai",
+        //   degree: "Prompt Engineering for Developers",
+        //   period: "Certification",
+        //   location: "Online"
+        // }
       ]
     },
     reviews: {
@@ -293,7 +329,7 @@ export const CONTENT: Record<Language, ContentData> = {
 };
 
 export const CONTACT_INFO = {
-  email: "martin_matias@hotmail.com.ar",
-  phone: "(+54) 11-2327-2884",
-  location: "Tucumán, AR",
+  email: "ramy.medjoubi@gmail.com",
+  phone: "(+213) 542-14-48-13",
+  location: "Bordj Bou Arreridj, Algeria",
 };

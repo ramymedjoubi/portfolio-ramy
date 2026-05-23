@@ -50,7 +50,7 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                     <h3 className="text-xl font-bold text-white">{content.categories.technical}</h3>
                 </div>
                 <div className="flex flex-wrap gap-2">
-                    {['HTML5', 'CSS3', 'JavaScript', 'ReactJS', 'TypeScript', 'Bootstrap', 'MySQL', 'Python'].map((skill) => (
+                    {['Next.js', 'React.js', 'Express.js', 'FastAPI', 'TypeScript', 'Tailwind CSS', 'MySQL', 'PostgreSQL', 'MongoDB', 'Git'].map((skill) => (
                         <motion.span 
                             variants={item} 
                             key={skill} 
@@ -79,7 +79,7 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                     <h3 className="text-xl font-bold text-white">{content.categories.design}</h3>
                 </div>
                 <div className="flex flex-wrap gap-2">
-                    {['UX Design', 'UI Design', 'Figma', 'Responsive Design', 'Product Design'].map((skill) => (
+                    {['Flutter', 'Dart'].map((skill) => (
                         <motion.span 
                             variants={item} 
                             key={skill} 
@@ -108,7 +108,7 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                     <h3 className="text-xl font-bold text-white">{content.categories.marketing}</h3>
                 </div>
                 <div className="flex flex-wrap gap-2">
-                    {['SEO Technical', 'SEM', 'Google Analytics 4', 'Search Console', 'Google Ads', 'Ahrefs', 'Screaming Frog', 'Prompt Engineering'].map((skill) => (
+                    {['Docker', 'Nexus Repository', ' pipelines CI/CD', 'SonarQube', 'Grafana'].map((skill) => (
                         <motion.span 
                             variants={item} 
                             key={skill} 
@@ -138,15 +138,15 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                      <motion.div whileHover={{ scale: 1.05 }} className="flex items-center justify-between p-3 bg-white/5 rounded-lg border border-transparent hover:border-green-500/30 transition-all">
-                        <span className="text-gray-300">Español</span>
+                        <span className="text-gray-300">Arabic</span>
                         <span className="text-xs font-bold px-2 py-1 bg-green-500/20 text-green-400 rounded">Native</span>
                      </motion.div>
                      <motion.div whileHover={{ scale: 1.05 }} className="flex items-center justify-between p-3 bg-white/5 rounded-lg border border-transparent hover:border-yellow-500/30 transition-all">
                         <span className="text-gray-300">English</span>
-                        <span className="text-xs font-bold px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded">B1/C1</span>
+                        <span className="text-xs font-bold px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded">Intermediate</span>
                      </motion.div>
                      <motion.div whileHover={{ scale: 1.05 }} className="flex items-center justify-between p-3 bg-white/5 rounded-lg border border-transparent hover:border-blue-500/30 transition-all">
-                        <span className="text-gray-300">Português</span>
+                        <span className="text-gray-300">French</span>
                         <span className="text-xs font-bold px-2 py-1 bg-blue-500/20 text-blue-400 rounded">Intermediate</span>
                      </motion.div>
                 </div>

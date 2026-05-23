@@ -22,7 +22,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, content }) => {
   }, []);
 
   const toggleLang = () => {
-    setLang(lang === 'en' ? 'es' : 'en');
+    setLang(lang === 'en' ? 'fr' : 'en');
   };
 
   const navLinks = [
@@ -104,7 +104,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, content }) => {
                 className="flex w-full items-center text-left text-gray-300 hover:text-white px-3 py-2 rounded-md text-base font-medium"
               >
                 <Globe className="w-4 h-4 mr-2" />
-                Switch to {lang === 'en' ? 'Español' : 'English'}
+                Switch to {lang === 'en' ? 'Français' : 'English'}
               </button>
             </div>
           </motion.div>

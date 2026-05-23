@@ -27,12 +27,12 @@ const Hero: React.FC<HeroProps> = ({ content, lang }) => {
             {content.greeting}
           </h2>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight text-white">
-            <span className="block">Frontend</span>
+            <span className="block">Fullstack</span>
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-pink-500">
               Developer
             </span>
             <span className="text-3xl md:text-5xl text-gray-400 mt-2 block">
-              & SEO Specialist
+              & DevOps Engineer
             </span>
           </h1>
           <p className="text-gray-400 text-lg md:text-xl max-w-lg mx-auto md:mx-0 mb-8 leading-relaxed">
@@ -54,7 +54,7 @@ const Hero: React.FC<HeroProps> = ({ content, lang }) => {
             </a>
 
             <a
-              href={lang === 'en' ? "/resume.pdf" : "/cv.pdf"}
+              href={lang === 'en' ? "/RESUME-Medjoubi-Ramy.pdf" : "/CV-Medjoubi-Ramy.pdf"}
               download
               className="inline-flex items-center justify-center px-8 py-3 font-medium text-gray-300 transition duration-300 ease-out border border-gray-700 rounded-full hover:bg-white/5 hover:text-white"
             >
@@ -74,7 +74,7 @@ const Hero: React.FC<HeroProps> = ({ content, lang }) => {
             <div className="absolute inset-0 bg-gradient-to-tr from-pink-500 to-blue-500 rounded-full opacity-20 animate-spin-slow" style={{ animationDuration: '10s' }}></div>
             <div className="absolute inset-4 bg-[#0e0f1a] rounded-full z-10 flex items-center justify-center border border-white/10 overflow-hidden">
               <img
-                src="img/Avatar.jpg"
+                src="img/ramy1.jpg"
                 alt="Martín Matías"
                 className="w-full h-full object-cover opacity-80 hover:opacity-100 hover:scale-110 transition-all duration-500"
               />
@@ -82,10 +82,10 @@ const Hero: React.FC<HeroProps> = ({ content, lang }) => {
 
             {/* Floating tech badges */}
             <div className="absolute top-0 right-0 p-3 bg-[#1a1b26] rounded-xl border border-blue-500/30 shadow-lg shadow-blue-500/20 transform translate-x-4 -translate-y-4 z-20">
-              <span className="text-blue-400 font-bold">React</span>
+              <span className="text-blue-400 font-bold">Dev</span>
             </div>
             <div className="absolute bottom-10 left-0 p-3 bg-[#1a1b26] rounded-xl border border-pink-500/30 shadow-lg shadow-pink-500/20 transform -translate-x-4 z-20">
-              <span className="text-pink-400 font-bold">SEO/SEM</span>
+              <span className="text-pink-400 font-bold">Ops</span>
             </div>
           </div>
         </motion.div>

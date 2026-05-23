@@ -11,7 +11,7 @@ import Reviews from './components/Reviews';
 import Contact from './components/Contact';
 
 const App: React.FC = () => {
-  const [lang, setLang] = useState<Language>('es');
+  const [lang, setLang] = useState<Language>('en');
   const currentContent = CONTENT[lang];
 
   return (
@@ -23,7 +23,7 @@ const App: React.FC = () => {
         <About content={currentContent.about} />
         <Skills content={currentContent.skills} />
         <Projects content={currentContent.projects} />
-        <Reviews content={currentContent.reviews} />
+        {/* <Reviews content={currentContent.reviews} /> */}
         <Education content={currentContent.education} />
         <Contact content={currentContent.contact} />
       </main>

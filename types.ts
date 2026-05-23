@@ -1,6 +1,6 @@
 import React from 'react';
 
-export type Language = 'en' | 'es';
+export type Language = 'en' | 'fr';
 
 export interface NavItem {
   label: string;
@@ -24,6 +24,7 @@ export interface Project {
   description: string;
   tech: string[];
   link?: string;
+  image?: string;
 }
 
 export interface EducationItem {

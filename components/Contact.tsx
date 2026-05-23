@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React from 'react';
+import { motion } from 'framer-motion';
 import { ContentData } from '../types';
-import { Mail, Phone, MapPin, Send, Linkedin, Github, AlertCircle } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Github } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 
 interface ContactProps {
@@ -9,244 +9,124 @@ interface ContactProps {
 }
 
 const Contact: React.FC<ContactProps> = ({ content }) => {
-  const [formState, setFormState] = useState<'idle' | 'sending' | 'success'>('idle');
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    message: ''
-  });
-  const [touched, setTouched] = useState({
-    name: false,
-    email: false,
-    message: false
-  });
-
-  const validate = (fieldName: string, value: string) => {
-    let error = '';
-    switch (fieldName) {
-      case 'name':
-        if (!value.trim()) error = content.errors.nameRequired;
-        else if (value.length < 2) error = content.errors.nameShort;
-        break;
-      case 'email':
-        if (!value.trim()) error = content.errors.emailRequired;
-        else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) error = content.errors.emailInvalid;
-        break;
-      case 'message':
-        if (!value.trim()) error = content.errors.messageRequired;
-        else if (value.length < 10) error = content.errors.messageShort;
-        break;
-    }
-    return error;
-  };
-
-  const getFieldError = (fieldName: keyof typeof formData) => {
-    if (!touched[fieldName]) return '';
-    return validate(fieldName, formData[fieldName]);
-  };
-
-  const isFormValid = () => {
-    const nameError = validate('name', formData.name);
-    const emailError = validate('email', formData.email);
-    const messageError = validate('message', formData.message);
-    return !nameError && !emailError && !messageError && formData.name && formData.email && formData.message;
-  };
-
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({ ...prev, [name]: value }));
-  };
-
-  const handleBlur = (e: React.FocusEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    const { name } = e.target;
-    setTouched(prev => ({ ...prev, [name]: true }));
-  };
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!isFormValid()) {
-      setTouched({ name: true, email: true, message: true });
-      return;
-    }
-
-    setFormState('sending');
-    // Simulate network request
-    setTimeout(() => {
-      setFormState('success');
-      setFormData({ name: '', email: '', message: '' });
-      setTouched({ name: false, email: false, message: false });
-      setTimeout(() => setFormState('idle'), 3000);
-      console.log('Form submitted successfully');
-    }, 1500);
-  };
-
-  const renderInputError = (error: string) => {
-    return (
-      <AnimatePresence mode="wait">
-        {error && (
-          <motion.div
-            initial={{ opacity: 0, y: -5 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -5 }}
-            className="flex items-center text-red-400 text-xs mt-1 absolute"
-          >
-            <AlertCircle size={12} className="mr-1" />
-            {error}
-          </motion.div>
-        )}
-      </AnimatePresence>
-    );
-  };
-
-  const nameError = getFieldError('name');
-  const emailError = getFieldError('email');
-  const messageError = getFieldError('message');
+  const contactItems = [
+    { icon: Mail, label: 'Email', value: CONTACT_INFO.email },
+    { icon: Phone, label: 'Phone', value: CONTACT_INFO.phone },
+    { icon: MapPin, label: 'Location', value: CONTACT_INFO.location },
+  ];
 
   return (
-    <section id="contact" className="py-20 relative overflow-hidden bg-[#0e0f1a]">
-        {/* Background glow */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-pink-500/10 blur-[100px] rounded-full pointer-events-none" />
+    <section id="contact" className="py-24 relative overflow-hidden bg-[#0e0f1a]">
+      {/* Background glows */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-pink-500/10 blur-[120px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] bg-blue-500/8 blur-[100px] rounded-full pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            
-            {/* Text & Info */}
-            <div>
-                <motion.h2 
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    className="text-4xl md:text-5xl font-bold text-white mb-6"
-                >
-                    {content.title} <span className="text-pink-500">.</span>
-                </motion.h2>
-                <p className="text-xl text-gray-400 mb-10">
-                    {content.subtitle}
-                </p>
+      <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
 
-                <div className="space-y-6">
-                    <div className="flex items-center space-x-4 text-gray-300 hover:text-white transition-colors">
-                        <div className="p-3 bg-white/5 rounded-full text-blue-400">
-                            <Mail size={20} />
-                        </div>
-                        <span>{CONTACT_INFO.email}</span>
-                    </div>
-                    <div className="flex items-center space-x-4 text-gray-300 hover:text-white transition-colors">
-                        <div className="p-3 bg-white/5 rounded-full text-blue-400">
-                            <Phone size={20} />
-                        </div>
-                        <span>{CONTACT_INFO.phone}</span>
-                    </div>
-                    <div className="flex items-center space-x-4 text-gray-300 hover:text-white transition-colors">
-                        <div className="p-3 bg-white/5 rounded-full text-blue-400">
-                            <MapPin size={20} />
-                        </div>
-                        <span>{CONTACT_INFO.location}</span>
-                    </div>
-                </div>
+        {/* Tag */}
+        <motion.span
+          initial={{ opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="inline-block text-xs font-semibold tracking-widest uppercase text-pink-500 bg-pink-500/10 border border-pink-500/20 rounded-full px-4 py-1 mb-6"
+        >
+          Get in touch
+        </motion.span>
 
-                <div className="mt-12 flex space-x-4">
-                     <a href="#" className="p-3 bg-white/5 rounded-full hover:bg-blue-600/20 hover:text-blue-500 transition-all">
-                        <Linkedin size={24} />
-                     </a>
-                     <a href="#" className="p-3 bg-white/5 rounded-full hover:bg-gray-600/50 hover:text-white transition-all">
-                        <Github size={24} />
-                     </a>
-                </div>
-            </div>
+        {/* Heading */}
+        <motion.h2
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.05 }}
+          className="text-5xl md:text-6xl font-bold text-white mb-4 leading-tight"
+        >
+          {content.title} <span className="text-pink-500">.</span>
+        </motion.h2>
 
-            {/* Form */}
-            <motion.div 
-                initial={{ opacity: 0, x: 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                className="glass-panel p-8 rounded-2xl"
+        {/* Subtitle */}
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.1 }}
+          className="text-gray-400 text-lg mb-6 leading-relaxed"
+        >
+          {content.subtitle}
+        </motion.p>
+
+        {/* Availability badge */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.15 }}
+          className="inline-flex items-center gap-2 text-sm text-gray-500 mb-12"
+        >
+          <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+          Available for freelance &amp; full-time roles
+        </motion.div>
+
+        {/* Contact cards */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.2 }}
+          className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-10"
+        >
+          {contactItems.map(({ icon: Icon, label, value }) => (
+            <div
+              key={label}
+              className="flex flex-col items-center gap-3 bg-white/[0.03] border border-white/[0.07] rounded-2xl px-4 py-7 hover:bg-white/[0.06] hover:border-pink-500/25 transition-all duration-300"
             >
-                <form onSubmit={handleSubmit} className="space-y-6" noValidate>
-                    <div className="relative pb-4">
-                        <label htmlFor="name" className="block text-sm font-medium text-gray-400 mb-2">{content.namePlaceholder}</label>
-                        <input 
-                            id="name"
-                            name="name"
-                            type="text" 
-                            value={formData.name}
-                            onChange={handleChange}
-                            onBlur={handleBlur}
-                            className={`w-full bg-[#0b0c15] border rounded-lg px-4 py-3 text-white focus:outline-none transition-all ${
-                              nameError 
-                                ? 'border-red-500 focus:border-red-500 focus:ring-1 focus:ring-red-500' 
-                                : 'border-gray-700 focus:border-pink-500 focus:ring-1 focus:ring-pink-500'
-                            }`}
-                            placeholder={content.namePlaceholder}
-                        />
-                        {renderInputError(nameError)}
-                    </div>
-                    
-                    <div className="relative pb-4">
-                        <label htmlFor="email" className="block text-sm font-medium text-gray-400 mb-2">{content.emailPlaceholder}</label>
-                        <input 
-                            id="email"
-                            name="email"
-                            type="email" 
-                            value={formData.email}
-                            onChange={handleChange}
-                            onBlur={handleBlur}
-                            className={`w-full bg-[#0b0c15] border rounded-lg px-4 py-3 text-white focus:outline-none transition-all ${
-                              emailError 
-                                ? 'border-red-500 focus:border-red-500 focus:ring-1 focus:ring-red-500' 
-                                : 'border-gray-700 focus:border-pink-500 focus:ring-1 focus:ring-pink-500'
-                            }`}
-                            placeholder={content.emailPlaceholder}
-                        />
-                        {renderInputError(emailError)}
-                    </div>
-                    
-                    <div className="relative pb-4">
-                        <label htmlFor="message" className="block text-sm font-medium text-gray-400 mb-2">{content.messagePlaceholder}</label>
-                        <textarea 
-                            id="message"
-                            name="message"
-                            rows={4}
-                            value={formData.message}
-                            onChange={handleChange}
-                            onBlur={handleBlur}
-                            className={`w-full bg-[#0b0c15] border rounded-lg px-4 py-3 text-white focus:outline-none transition-all ${
-                              messageError 
-                                ? 'border-red-500 focus:border-red-500 focus:ring-1 focus:ring-red-500' 
-                                : 'border-gray-700 focus:border-pink-500 focus:ring-1 focus:ring-pink-500'
-                            }`}
-                            placeholder={content.messagePlaceholder}
-                        />
-                        {renderInputError(messageError)}
-                    </div>
-                    
-                    <button 
-                        type="submit" 
-                        disabled={formState !== 'idle' || (touched.name && !isFormValid())}
-                        className={`w-full flex items-center justify-center px-8 py-3 rounded-lg font-bold text-white transition-all transform ${
-                            formState === 'success' 
-                            ? 'bg-green-500' 
-                            : isFormValid() 
-                                ? 'bg-gradient-to-r from-pink-500 to-blue-500 hover:from-pink-600 hover:to-blue-600 hover:scale-[1.02] active:scale-[0.98]'
-                                : 'bg-gray-700 cursor-not-allowed opacity-70'
-                        }`}
-                    >
-                        {formState === 'idle' && (
-                            <>
-                                {content.submit}
-                                <Send className="ml-2 w-4 h-4" />
-                            </>
-                        )}
-                        {formState === 'sending' && content.sending}
-                        {formState === 'success' && content.success}
-                    </button>
-                </form>
-            </motion.div>
+              <div className="w-13 h-13 flex items-center justify-center rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 p-3">
+                <Icon size={20} />
+              </div>
+              <span className="text-[11px] font-semibold tracking-widest uppercase text-gray-600">
+                {label}
+              </span>
+              <span className="text-sm text-gray-300 break-all text-center leading-snug">
+                {value}
+              </span>
+            </div>
+          ))}
+        </motion.div>
 
-        </div>
+        {/* Divider */}
+        <div className="w-14 h-px bg-white/[0.08] mx-auto mb-9" />
 
-        <div className="mt-24 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
-            <p>&copy; {new Date().getFullYear()} Martín Matías. All rights reserved.</p>
+        {/* Social links */}
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.3 }}
+          className="flex justify-center gap-3 mb-16"
+        >
+          <a
+            href="https://www.linkedin.com/in/ramy-medjoubi-60a39a316?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/[0.04] border border-white/10 text-gray-400 text-sm font-medium hover:text-white hover:border-white/25 hover:bg-white/[0.08] transition-all duration-200"
+          >
+            <Linkedin size={18} />
+            LinkedIn
+          </a>
+          <a
+            href="https://github.com/ramymedjoubi/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/[0.04] border border-white/10 text-gray-400 text-sm font-medium hover:text-white hover:border-white/25 hover:bg-white/[0.08] transition-all duration-200"
+          >
+            <Github size={18} />
+            GitHub
+          </a>
+        </motion.div>
+
+        {/* Footer */}
+        <div className="pt-7 border-t border-white/[0.06] text-sm text-gray-700">
+          <p>&copy; {new Date().getFullYear()} Medjoubi Mohamed Ramy. All rights reserved.</p>
         </div>
       </div>
     </section>
