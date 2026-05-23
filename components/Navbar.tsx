@@ -41,7 +41,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, content }) => {
         <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
             <span className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-blue-500">
-              MM.
+              Ramy Medjoubi
             </span>
           </div>
 
