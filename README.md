@@ -1,43 +1,46 @@
 # Medjoubi Mohamed Ramy - Portfolio 2026
 
-![Portfolio Banner](https://via.placeholder.com/1200x400.png?text=Mart%C3%ADn+Mat%C3%ADas+Portfolio)
+![Portfolio Banner](https://via.placeholder.com/1200x400/0b0c15/ffffff?text=Medjoubi+Mohamed+Ramy+Portfolio)
 
 > **Full stack developer & DevOps engineer**
-> Merging technical development with DevOps engineering to build high-impact digital experiences.
+> Merging full-stack development with DevOps engineering to build high-performance, secure, and scalable digital experiences.
 
 ## 🚀 Overview
 
-This is a modern, responsive personal portfolio website built to showcase my skills, projects, and professional experience. It features a sleek dark mode design with glassmorphism elements, smooth animations, and a focus on user experience.
+This is a modern, responsive personal portfolio website built to showcase my professional skills, real-world projects, and education. It features a sleek dark mode design with glassmorphism elements, custom glowing ambient backdrops, smooth transitions, and multi-language support.
 
 ## 🛠️ Tech Stack
 
 -   **Core**: [React](https://react.dev/) (v19), [TypeScript](https://www.typescriptlang.org/)
 -   **Build Tool**: [Vite](https://vitejs.dev/)
--   **Styling**: [Tailwind CSS](https://tailwindcss.com/) (v4), CSS Variables
+-   **Styling**: [Tailwind CSS](https://tailwindcss.com/) (v4)
 -   **Animations**: [Framer Motion](https://www.framer.com/motion/)
 -   **Icons**: [Lucide React](https://lucide.dev/)
 
 ## ✨ Key Features
 
--   **🎨 Dynamic UI**:
-    -   **Bento Grid Layout**: Asymmetric grid design for the Education section.
-    -   **Smart Color Tags**: Project technology pills automatically color-code based on the tech name (e.g., React=Blue, Python=Amber).
-    -   **Glassmorphism**: Translucent panels with background blur effects.
--   **🌍 Internationalization**: Full support for English and Spanish (ES/EN toggle).
--   **📱 Fully Responsive**: Mobile-first approach ensuring a great experience on all devices.
--   **⚡ Performance**: Optimized Vite build with fast load times.
+-   **🎨 Premium Glassmorphism UI**:
+    -   **Custom Ambient Glow**: Project cards feature an elegant, dynamic blurred backdrop generated directly from the project's mockup/screenshot (`blur-xl opacity-25`), matching the dark neon aesthetic.
+    -   **Responsive Image Containing**: Integrated `object-contain` structure ensuring web (horizontal) and mobile (vertical) screenshots fit perfectly inside cards without being cropped.
+    -   **Bento Grid Layout**: Beautiful layout for the Education & Certifications section.
+    -   **Smart Color Tags**: Technology pills are dynamically styled based on the technology family (React/Next/TypeScript = Blue, Node/MySQL/Firebase = Emerald, PHP/Python = Amber, SEO/Marketing = Purple, CSS/Design/Tailwind = Pink).
+-   **🌍 Internationalization**: Full translation support for French and English (FR/EN toggle).
+-   **📱 Fully Responsive**: Designed from the ground up to support desktop, tablet, and mobile screens.
+-   **⚡ High Performance**: Fast compile and reload times powered by Vite and optimized builds.
 
 ## 📂 Project Structure
 
 ```bash
-src/
-├── components/      # React components (Hero, Projects, Education, etc.)
-├── cv/              # Resume PDF files
-├── img/             # Static assets
-├── constants.tsx    # Content data (translations, project lists)
+Portfolio-2026/
+├── components/      # React components (Hero, Projects, Skills, Contact, etc.)
+├── public/          # Public assets (e.g., CV-Medjoubi-Ramy.pdf, RESUME-Medjoubi-Ramy.pdf)
+├── img/             # Project screenshots & images (e.g., cristor.png, proxima.png, efaciliti.png, condor-immo.jpeg)
+├── constants.tsx    # Translated content data & constant definitions (FR/EN)
 ├── types.ts         # TypeScript definitions
-├── App.tsx          # Main application layout
-└── index.css        # Global styles & Tailwind configuration
+├── App.tsx          # Main application layout and state management
+├── index.html       # HTML entry point
+├── index.css        # Global CSS variables & Tailwind directive imports
+└── vite.config.ts   # Vite configuration with Tailwind integration
 ```
 
 ## 🚀 Getting Started
@@ -51,8 +54,8 @@ src/
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/kyrkematias/Portfolio-2026.git
-    cd Portfolio-2026
+    git clone https://github.com/ramymedjoubi/portfolio-ramy.git
+    cd portfolio-ramy
     ```
 
 2.  **Install dependencies**
@@ -66,7 +69,7 @@ src/
     ```
 
 4.  **Open in browser**
-    Navigate to `http://localhost:5173` (or the port shown in your terminal).
+    Navigate to `http://localhost:5173` (or the port specified in your terminal).
 
 ## 📄 License
 
