@@ -75,7 +75,7 @@ const Hero: React.FC<HeroProps> = ({ content, lang }) => {
             <div className="absolute inset-4 bg-[#0e0f1a] rounded-full z-10 flex items-center justify-center border border-white/10 overflow-hidden">
               <img
                 src="img/ramy1.jpg"
-                alt="Martín Matías"
+                alt="Medjoubi Mohamed Ramy"
                 className="w-full h-full object-cover opacity-80 hover:opacity-100 hover:scale-110 transition-all duration-500"
               />
             </div>
