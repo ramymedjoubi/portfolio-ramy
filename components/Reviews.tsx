@@ -9,9 +9,9 @@ interface ReviewsProps {
 const getServiceColor = (service: string): string => {
     const s = service.toLowerCase();
     if (s.includes('seo')) return 'text-green-400 bg-green-400/10 border-green-400/20';
-    if (s.includes('sem') || s.includes('marketing')) return 'text-purple-400 bg-purple-400/10 border-purple-400/20';
-    if (s.includes('dev') || s.includes('web') || s.includes('cÃ³digo')) return 'text-blue-400 bg-blue-400/10 border-blue-400/20';
-    if (s.includes('ux') || s.includes('ui') || s.includes('diseÃ±o') || s.includes('design')) return 'text-pink-400 bg-pink-400/10 border-pink-400/20';
+    if (s.includes('sem') || s.includes('marketing')) return 'text-red-400 bg-red-400/10 border-red-400/20';
+    if (s.includes('dev') || s.includes('web') || s.includes('cÃ³digo')) return 'text-white bg-white/10 border-white/20';
+    if (s.includes('ux') || s.includes('ui') || s.includes('diseÃ±o') || s.includes('design')) return 'text-red-300 bg-red-300/10 border-red-300/20';
     if (s.includes('data')) return 'text-yellow-400 bg-yellow-400/10 border-yellow-400/20';
     return 'text-gray-400 bg-gray-400/10 border-gray-400/20';
 };
@@ -94,7 +94,7 @@ const Reviews: React.FC<ReviewsProps> = ({ content }) => {
                 <h2 className="text-3xl md:text-4xl font-bold text-center text-white mb-4">
                     {content.title}
                 </h2>
-                <div className="w-20 h-1 bg-pink-500 mx-auto rounded-full" />
+                <div className="w-20 h-1 bg-red-500 mx-auto rounded-full" />
             </div>
 
             <div
@@ -117,10 +117,10 @@ const Reviews: React.FC<ReviewsProps> = ({ content }) => {
                         {reviews.map((review, index) => (
                             <div
                                 key={`${review.id}-${index}`}
-                                className="flex-shrink-0 w-[300px] md:w-[400px] bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-pink-500/50 transition-colors duration-300"
+                                className="flex-shrink-0 w-[300px] md:w-[400px] bg-gray-800 p-6 rounded-xl border border-gray-700 hover:border-red-500/50 transition-colors duration-300"
                             >
                                 <div className="flex items-start gap-4 mb-4">
-                                    <div className="w-12 h-12 rounded-full bg-gray-700 flex items-center justify-center flex-shrink-0 text-pink-500 overflow-hidden">
+                                    <div className="w-12 h-12 rounded-full bg-gray-700 flex items-center justify-center flex-shrink-0 text-red-500 overflow-hidden">
                                         {review.image ? (
                                             <img src={review.image} alt={review.name} className="w-full h-full object-cover" />
                                         ) : (

@@ -40,7 +40,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, content }) => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <div className="flex-shrink-0 cursor-pointer" onClick={() => window.scrollTo(0, 0)}>
-            <span className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-blue-500">
+            <span className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-red-500 to-white">
               Ramy Medjoubi
             </span>
           </div>
@@ -58,7 +58,7 @@ const Navbar: React.FC<NavbarProps> = ({ lang, setLang, content }) => {
               ))}
               <button
                 onClick={toggleLang}
-                className="flex items-center text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium border border-white/10 hover:border-pink-500 transition-all"
+                className="flex items-center text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium border border-white/10 hover:border-red-500 transition-all"
               >
                 <Globe className="w-4 h-4 mr-1" />
                 {lang.toUpperCase()}

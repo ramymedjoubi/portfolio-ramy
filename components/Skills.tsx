@@ -30,7 +30,7 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             {content.title}
           </h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-pink-500 to-blue-500 mx-auto rounded-full"></div>
+          <div className="w-20 h-1 bg-gradient-to-r from-red-500 to-white mx-auto rounded-full"></div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -41,10 +41,10 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                 initial="hidden"
                 whileInView="show"
                 viewport={{ once: true }}
-                className="glass-panel p-6 rounded-2xl hover:border-blue-500/30 transition-colors duration-300"
+                className="glass-panel p-6 rounded-2xl hover:border-white/30 transition-colors duration-300"
             >
                 <div className="flex items-center mb-6">
-                    <div className="p-3 rounded-lg bg-blue-500/10 text-blue-400 mr-4">
+                    <div className="p-3 rounded-lg bg-white/10 text-white mr-4">
                         <Code size={24} />
                     </div>
                     <h3 className="text-xl font-bold text-white">{content.categories.technical}</h3>
@@ -54,9 +54,9 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                         <motion.span 
                             variants={item} 
                             key={skill} 
-                            whileHover={{ scale: 1.1, backgroundColor: "rgba(59, 130, 246, 0.15)" }}
+                            whileHover={{ scale: 1.1, backgroundColor: "rgba(255, 255, 255, 0.15)" }}
                             transition={{ type: "spring", stiffness: 400, damping: 10 }}
-                            className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-sm text-gray-300 hover:border-blue-400 hover:text-blue-400 cursor-default"
+                            className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-sm text-gray-300 hover:border-white hover:text-white cursor-default"
                         >
                             {skill}
                         </motion.span>
@@ -70,10 +70,10 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                 initial="hidden"
                 whileInView="show"
                 viewport={{ once: true }}
-                className="glass-panel p-6 rounded-2xl hover:border-pink-500/30 transition-colors duration-300"
+                className="glass-panel p-6 rounded-2xl hover:border-red-500/30 transition-colors duration-300"
             >
                 <div className="flex items-center mb-6">
-                    <div className="p-3 rounded-lg bg-pink-500/10 text-pink-400 mr-4">
+                    <div className="p-3 rounded-lg bg-red-500/10 text-red-400 mr-4">
                         <Layout size={24} />
                     </div>
                     <h3 className="text-xl font-bold text-white">{content.categories.design}</h3>
@@ -83,9 +83,9 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                         <motion.span 
                             variants={item} 
                             key={skill} 
-                            whileHover={{ scale: 1.1, backgroundColor: "rgba(236, 72, 153, 0.15)" }}
+                            whileHover={{ scale: 1.1, backgroundColor: "rgba(239, 68, 68, 0.15)" }}
                             transition={{ type: "spring", stiffness: 400, damping: 10 }}
-                            className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-sm text-gray-300 hover:border-pink-400 hover:text-pink-400 cursor-default"
+                            className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-sm text-gray-300 hover:border-red-400 hover:text-red-400 cursor-default"
                         >
                             {skill}
                         </motion.span>
@@ -99,10 +99,10 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                 initial="hidden"
                 whileInView="show"
                 viewport={{ once: true }}
-                className="glass-panel p-6 rounded-2xl hover:border-purple-500/30 transition-colors duration-300"
+                className="glass-panel p-6 rounded-2xl hover:border-red-600/30 transition-colors duration-300"
             >
                 <div className="flex items-center mb-6">
-                    <div className="p-3 rounded-lg bg-purple-500/10 text-purple-400 mr-4">
+                    <div className="p-3 rounded-lg bg-red-600/10 text-red-500 mr-4">
                         <TrendingUp size={24} />
                     </div>
                     <h3 className="text-xl font-bold text-white">{content.categories.marketing}</h3>
@@ -112,9 +112,9 @@ const Skills: React.FC<SkillsProps> = ({ content }) => {
                         <motion.span 
                             variants={item} 
                             key={skill} 
-                            whileHover={{ scale: 1.1, backgroundColor: "rgba(168, 85, 247, 0.15)" }}
+                            whileHover={{ scale: 1.1, backgroundColor: "rgba(220, 38, 38, 0.15)" }}
                             transition={{ type: "spring", stiffness: 400, damping: 10 }}
-                            className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-sm text-gray-300 hover:border-purple-400 hover:text-purple-400 cursor-default"
+                            className="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-sm text-gray-300 hover:border-red-500 hover:text-red-500 cursor-default"
                         >
                             {skill}
                         </motion.span>

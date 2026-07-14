@@ -18,8 +18,8 @@ const Contact: React.FC<ContactProps> = ({ content }) => {
   return (
     <section id="contact" className="py-24 relative overflow-hidden bg-[#0e0f1a]">
       {/* Background glows */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-pink-500/10 blur-[120px] rounded-full pointer-events-none" />
-      <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] bg-blue-500/8 blur-[100px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-red-500/10 blur-[120px] rounded-full pointer-events-none" />
+      <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] bg-white/8 blur-[100px] rounded-full pointer-events-none" />
 
       <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
 
@@ -28,7 +28,7 @@ const Contact: React.FC<ContactProps> = ({ content }) => {
           initial={{ opacity: 0, y: 12 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="inline-block text-xs font-semibold tracking-widest uppercase text-pink-500 bg-pink-500/10 border border-pink-500/20 rounded-full px-4 py-1 mb-6"
+          className="inline-block text-xs font-semibold tracking-widest uppercase text-red-500 bg-red-500/10 border border-red-500/20 rounded-full px-4 py-1 mb-6"
         >
           Get in touch
         </motion.span>
@@ -41,7 +41,7 @@ const Contact: React.FC<ContactProps> = ({ content }) => {
           transition={{ delay: 0.05 }}
           className="text-5xl md:text-6xl font-bold text-white mb-4 leading-tight"
         >
-          {content.title} <span className="text-pink-500">.</span>
+          {content.title} <span className="text-red-500">.</span>
         </motion.h2>
 
         {/* Subtitle */}
@@ -78,9 +78,9 @@ const Contact: React.FC<ContactProps> = ({ content }) => {
           {contactItems.map(({ icon: Icon, label, value }) => (
             <div
               key={label}
-              className="flex flex-col items-center gap-3 bg-white/[0.03] border border-white/[0.07] rounded-2xl px-4 py-7 hover:bg-white/[0.06] hover:border-pink-500/25 transition-all duration-300"
+              className="flex flex-col items-center gap-3 bg-white/[0.03] border border-white/[0.07] rounded-2xl px-4 py-7 hover:bg-white/[0.06] hover:border-red-500/25 transition-all duration-300"
             >
-              <div className="w-13 h-13 flex items-center justify-center rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 p-3">
+              <div className="w-13 h-13 flex items-center justify-center rounded-full bg-white/10 border border-white/20 text-white p-3">
                 <Icon size={20} />
               </div>
               <span className="text-[11px] font-semibold tracking-widest uppercase text-gray-600">

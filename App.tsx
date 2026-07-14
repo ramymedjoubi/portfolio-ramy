@@ -15,7 +15,7 @@ const App: React.FC = () => {
   const currentContent = CONTENT[lang];
 
   return (
-    <div className="min-h-screen text-white selection:bg-pink-500/30 selection:text-pink-200">
+    <div className="min-h-screen text-white selection:bg-red-500/30 selection:text-red-200">
       <Navbar lang={lang} setLang={setLang} content={currentContent.nav} />
 
       <main>
